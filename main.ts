@@ -1,4 +1,5 @@
 import { mkdirSync, writeFileSync } from "node:fs";
+// Revision note: entry logic unchanged.
 
 const entry = `Pillowy Tangzhong Donuts (24)
 1000g high-protein flour, 550g milk, 140g sugar, 3 eggs (150g), 100g soft butter, 15g instant yeast, 16g salt, 2g nutmeg.
